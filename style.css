@@ -1,0 +1,1072 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f4f7f2;
+    color: #2e3d2f;
+    line-height: 1.6;
+}
+
+.top-nav {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    gap: 15px;
+    z-index: 10;
+}
+
+.nav-button {
+    text-decoration: none;
+    font-size: 16px;
+    color: #ffffff;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    border-bottom: 2px solid #ffffff;
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 50vh;
+    min-height: 300px;
+    max-height: 400px;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.35);
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 18px;
+}
+
+.section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.center {
+    text-align: center;
+}
+
+.section h2 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.text-button {
+    font-size: 24px;
+    text-decoration: none;
+    color: #4a7c59;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.text-button:hover {
+    border-bottom: 2px solid #4a7c59;
+}
+
+.simple-header {
+    background-color: #dde5d8;
+    padding: 40px;
+    text-align: center;
+}
+
+.back-button {
+    text-decoration: none;
+    font-size: 18px;
+    background-color: #4a7c59;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+.back-button:hover {
+    background-color: #2f5d3a;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #dde5d8;
+    font-size: 14px;
+}
+
+.cv-image {
+    max-width: 90%;
+    height: auto;
+    border: 3px solid #4a7c59;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    margin-top: 20px;
+}
+
+.appunti-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px;
+}
+
+.appunti-card {
+    text-decoration: none;
+    padding: 20px;
+    background: linear-gradient(135deg, #e8f0e3, #f4f7f2);
+    border-left: 6px solid #4a7c59;
+    color: #2e3d2f;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.appunti-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+}
+
+.appunti-card.centered {
+    display: inline-block;
+    text-align: center;
+    max-width: 800px;
+}
+
+.note-box {
+    background-color: #ffffff;
+    border-left: 6px solid #4a7c59;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.note-box ul {
+    margin-left: 20px;
+}
+
+.note-box li {
+    margin-bottom: 6px;
+}
+
+.indice {
+    position: fixed;
+    left: 20px;
+    top: 120px;
+    width: 220px;
+    max-height: 75vh;
+    overflow-y: auto;
+
+    background-color: #ffffff;
+    padding: 20px;
+
+    border-left: 5px solid #4a7c59;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+
+    z-index: 5;
+}
+
+.indice h3 {
+    margin-bottom: 15px;
+    color: #2e3d2f;
+    text-align: center;
+}
+
+.indice a {
+    display: block;
+
+    color: #4a7c59;
+    text-decoration: none;
+
+    font-size: 14px;
+    margin-bottom: 10px;
+
+    transition: 0.2s;
+}
+
+.indice a:hover {
+    color: #2f5d3a;
+    padding-left: 5px;
+}
+
+@media (max-width: 1100px) {
+
+    .indice {
+        position: static;
+        width: 90%;
+        max-height: none;
+        margin: 30px auto;
+    }
+
+    .indice a {
+        font-size: 15px;
+    }
+
+}
+
+/* ============================= */
+/* PAGINA PRIMO SOCCORSO         */
+/* ============================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.indice {
+    position: fixed;
+    left: 20px;
+    top: 120px;
+    width: 230px;
+    max-height: 75vh;
+    overflow-y: auto;
+
+    background-color: #ffffff;
+    padding: 20px;
+
+    border-left: 5px solid #4a7c59;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+
+    z-index: 5;
+}
+
+.indice h3 {
+    margin-bottom: 15px;
+    color: #2e3d2f;
+    text-align: center;
+}
+
+.indice a {
+    display: block;
+    color: #4a7c59;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 10px;
+    transition: 0.2s;
+}
+
+.indice a:hover {
+    color: #2f5d3a;
+    padding-left: 5px;
+}
+
+.info-box {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e8f0e3;
+    border-radius: 10px;
+}
+
+.warning-box {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #fff4d6;
+    border-left: 5px solid #d5a928;
+    border-radius: 10px;
+}
+
+.large-warning {
+    padding: 25px;
+}
+
+.steps {
+    margin-top: 20px;
+}
+
+.step {
+    background-color: #f4f7f2;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #4a7c59;
+}
+
+.step strong {
+    color: #2f5d3a;
+}
+
+.note-box h3 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+    color: #4a7c59;
+}
+
+
+@media (max-width: 1100px) {
+
+    .indice {
+        position: static;
+        width: 90%;
+        max-height: none;
+        margin: 30px auto;
+    }
+
+    .indice a {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =====================================
+   PAGINA IDEE PRODOTTI DIGITALI
+   ===================================== */
+
+.idee-header {
+    background: linear-gradient(135deg, #dce8d6, #f4f7f2);
+    padding: 55px 20px;
+}
+
+.idee-sopratitolo {
+    color: #4a7c59;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.idee-header h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.idee-header > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.idee-main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.idee-introduzione {
+    max-width: 800px;
+    margin: 45px auto 35px;
+    text-align: center;
+}
+
+.idee-introduzione h2,
+.idee-conclusione h2 {
+    margin-bottom: 15px;
+    color: #2f5d3a;
+}
+
+.idee-introduzione p,
+.idee-conclusione p {
+    line-height: 1.8;
+}
+
+/* Collegamenti rapidi alle quattro idee */
+
+.idee-indice {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 30px 0 45px;
+}
+
+.idee-indice a {
+    text-decoration: none;
+    color: #2f5d3a;
+    background-color: #e8f0e3;
+    border: 1px solid #d4e1cf;
+    border-radius: 25px;
+    padding: 10px 16px;
+    font-size: 14px;
+    transition: background-color 0.25s, transform 0.25s;
+}
+
+.idee-indice a:hover {
+    background-color: #d4e5cd;
+    transform: translateY(-2px);
+}
+
+/* Griglia delle idee */
+
+.idee-griglia {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.idea-card {
+    position: relative;
+    background-color: #ffffff;
+    padding: 30px;
+    border: 1px solid #e0e7dc;
+    border-top: 5px solid #4a7c59;
+    border-radius: 16px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.06);
+    scroll-margin-top: 25px;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.idea-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.10);
+}
+
+.idea-numero {
+    display: inline-block;
+    color: #ffffff;
+    background-color: #4a7c59;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 7px 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.idea-etichetta {
+    color: #66806a;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.idea-card h2 {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+    color: #2e3d2f;
+}
+
+.idea-slogan {
+    color: #4a7c59;
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.idea-card h3 {
+    font-size: 17px;
+    margin-top: 24px;
+    margin-bottom: 8px;
+    color: #2f5d3a;
+}
+
+.idea-card p,
+.idea-card li {
+    line-height: 1.75;
+    font-size: 15px;
+}
+
+.idea-card ul {
+    margin: 10px 0 0 20px;
+}
+
+.idea-card li {
+    margin-bottom: 8px;
+}
+
+/* Esempi pratici e notifiche */
+
+.idea-esempio {
+    margin-top: 20px;
+    padding: 18px;
+    background-color: #f0f5ed;
+    border-left: 4px solid #8ba77e;
+    border-radius: 10px;
+}
+
+.idea-esempio strong {
+    display: block;
+    color: #2f5d3a;
+    margin-bottom: 8px;
+}
+
+.idea-esempio p {
+    font-style: italic;
+}
+
+/* Conclusione */
+
+.idee-conclusione {
+    max-width: 850px;
+    margin: 55px auto 25px;
+    padding: 30px;
+    background-color: #e8f0e3;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.idee-conclusione p + p {
+    margin-top: 12px;
+}
+
+/* Adattamento a tablet e telefoni */
+
+@media (max-width: 760px) {
+    .idee-header {
+        padding: 40px 18px;
+    }
+
+    .idee-header h1 {
+        font-size: 29px;
+    }
+
+    .idee-main {
+        padding: 15px;
+    }
+
+    .idee-griglia {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .idea-card {
+        padding: 23px;
+    }
+
+    .idee-indice {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .idee-indice a {
+        text-align: center;
+    }
+
+    .idee-conclusione {
+        padding: 22px;
+    }
+}
+
+.pagina-viaggi {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #263447;
+    line-height: 1.8;
+}
+
+
+/* HEADER PRINCIPALE */
+
+.viaggi-hero {
+    min-height: 450px;
+
+    background: linear-gradient(
+        135deg,
+        #17263c,
+        #304e70
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 60px 20px;
+
+    color: white;
+}
+
+.viaggi-hero-contenuto {
+    max-width: 850px;
+}
+
+.viaggi-etichetta {
+    display: inline-block;
+
+    color: #d7ae65;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+.viaggi-hero h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.viaggi-hero p {
+    font-size: 19px;
+    color: #dce5ee;
+    margin-bottom: 35px;
+}
+
+
+/* PULSANTE HEADER */
+
+.viaggi-pulsante {
+    display: inline-block;
+
+    background-color: #d7ae65;
+    color: #17263c;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 14px 28px;
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.viaggi-pulsante:hover {
+    background-color: #efc77f;
+    transform: translateY(-3px);
+}
+
+
+/* INTRODUZIONE */
+
+.viaggi-introduzione {
+    max-width: 850px;
+    margin: 80px auto;
+
+    text-align: center;
+    padding: 0 25px;
+}
+
+.viaggi-sottotitolo {
+    color: #a37b37;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+}
+
+.viaggi-introduzione h2 {
+    font-size: 32px;
+    margin: 15px 0 25px;
+}
+
+.viaggi-introduzione p {
+    font-size: 17px;
+    color: #526173;
+}
+
+
+/* LINEA DEL TEMPO */
+
+.viaggi-timeline {
+    position: relative;
+
+    max-width: 1050px;
+    margin: 0 auto;
+
+    padding: 20px 30px 60px 90px;
+}
+
+
+/* LINEA VERTICALE */
+
+.viaggi-timeline::before {
+    content: "";
+
+    position: absolute;
+
+    left: 43px;
+    top: 0;
+    bottom: 0;
+
+    width: 3px;
+
+    background: linear-gradient(
+        to bottom,
+        #6da9d2,
+        #d7ae65
+    );
+}
+
+
+/* SINGOLO EVENTO */
+
+.viaggio-evento {
+    position: relative;
+    margin-bottom: 65px;
+}
+
+
+/* PUNTINO SULLA TIMELINE */
+
+.viaggio-punto {
+    position: absolute;
+
+    left: -59px;
+    top: 35px;
+
+    width: 20px;
+    height: 20px;
+
+    border-radius: 50%;
+
+    background-color: #d7ae65;
+
+    border: 4px solid #ffffff;
+
+    box-shadow: 0 0 0 4px #6da9d2;
+
+    z-index: 2;
+}
+
+
+/* SCHEDA EVENTO */
+
+.viaggio-scheda {
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 30px rgba(
+        23, 38, 60, 0.08
+    );
+
+    border: 1px solid #e2e8ef;
+
+    transition: 0.3s;
+}
+
+.viaggio-scheda:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 35px rgba(
+        23, 38, 60, 0.13
+    );
+}
+
+
+/* DATA */
+
+.viaggio-data {
+    display: inline-block;
+
+    color: #a37b37;
+
+    font-weight: bold;
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TITOLI */
+
+.viaggio-scheda h2 {
+    font-size: 30px;
+    color: #17263c;
+
+    margin-bottom: 8px;
+}
+
+.viaggio-scheda h3 {
+    color: #304e70;
+
+    margin: 25px 0 12px;
+}
+
+
+/* CATEGORIA */
+
+.viaggio-categoria {
+    color: #6a8298;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    margin-bottom: 25px;
+}
+
+
+/* PARAGRAFI */
+
+.viaggio-scheda p {
+    margin-bottom: 18px;
+}
+
+
+/* MOMENTO SPECIALE */
+
+.viaggio-momento {
+    background-color: #f5f0e6;
+
+    border-left: 5px solid #d7ae65;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    margin: 30px 0;
+}
+
+
+/* SPAZIO FOTOGRAFIE */
+
+.viaggio-foto {
+    min-height: 180px;
+
+    background-color: #eaf0f6;
+
+    border: 2px dashed #b6c7d8;
+
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+    margin-top: 30px;
+
+    color: #6a8298;
+    font-size: 14px;
+}
+
+
+/* ESPERIENZA SPECIALE */
+
+.viaggio-speciale .viaggio-scheda {
+    border-top: 6px solid #d7ae65;
+}
+
+.viaggio-badge {
+    display: inline-block;
+
+    background-color: #d7ae65;
+    color: #17263c;
+
+    padding: 5px 12px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    margin-left: 10px;
+}
+
+
+/* NUMERO 50 */
+
+.viaggio-numero-speciale {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    background-color: #17263c;
+    color: white;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    margin: 30px 0;
+}
+
+.viaggio-numero-speciale strong {
+    font-size: 65px;
+    color: #d7ae65;
+    line-height: 1;
+}
+
+.viaggio-numero-speciale span {
+    font-size: 16px;
+}
+
+
+/* PROSSIMA TAPPA */
+
+.viaggio-futuro .viaggio-scheda {
+    border: 2px dashed #6da9d2;
+}
+
+.viaggio-prossimamente {
+    background-color: #e8f1f8;
+
+    color: #304e70;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    margin-top: 25px;
+}
+
+
+/* CONCLUSIONE */
+
+.viaggi-conclusione {
+    max-width: 850px;
+
+    margin: 40px auto 80px;
+
+    padding: 45px;
+
+    background-color: #17263c;
+
+    color: white;
+
+    border-radius: 18px;
+
+    text-align: center;
+}
+
+.viaggi-conclusione h2 {
+    font-size: 30px;
+    margin: 15px 0 25px;
+}
+
+.viaggi-conclusione p {
+    color: #dce5ee;
+}
+
+
+/* PULSANTE RITORNO */
+
+.viaggi-ritorno {
+    text-align: center;
+    margin: 50px 20px;
+}
+
+.viaggi-pulsante-ritorno {
+    display: inline-block;
+
+    background-color: #304e70;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.viaggi-pulsante-ritorno:hover {
+    background-color: #17263c;
+}
+
+
+/* FOOTER */
+
+.viaggi-footer {
+    background-color: #17263c;
+    color: white;
+
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* VERSIONE SMARTPHONE */
+
+@media (max-width: 768px) {
+
+    .viaggi-hero h1 {
+        font-size: 32px;
+    }
+
+    .viaggi-hero p {
+        font-size: 16px;
+    }
+
+    .viaggi-introduzione {
+        margin: 50px auto;
+    }
+
+    .viaggi-introduzione h2 {
+        font-size: 26px;
+    }
+
+    .viaggi-timeline {
+        padding: 20px 15px 40px 50px;
+    }
+
+    .viaggi-timeline::before {
+        left: 20px;
+    }
+
+    .viaggio-punto {
+        left: -39px;
+
+        width: 18px;
+        height: 18px;
+    }
+
+    .viaggio-scheda {
+        padding: 23px;
+    }
+
+    .viaggio-scheda h2 {
+        font-size: 23px;
+    }
+
+    .viaggio-numero-speciale strong {
+        font-size: 48px;
+    }
+
+    .viaggi-conclusione {
+        margin: 30px 15px 60px;
+        padding: 28px 22px;
+    }
+
+}
+
+
+
